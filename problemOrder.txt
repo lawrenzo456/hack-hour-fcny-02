@@ -1,0 +1,42 @@
+From Robyn - 
+notes: 
+5-10 minutes to read and clarify; 
+focused individual work time, 
+break down the problem clearly, 
+write clean intentional code, 
+practice how you think
+
+structured process: 
+clarify the problem
+sketch/pseudo-code
+implementation
+reviewing and discussing time/ space complexity
+focus on communication, organized thought and problem solving under pressure
+
+3/2: pow.ts
+[there may be one in here but I couldn't find it, its 3/3/26 a Tuesday]
+3/4: fizzbuzz
+3/5: duplicate number
+3/6: fast cache
+two-sums.ts
+mode.ts
+common-element.ts
+get-all-products.ts
+longest common prefix
+max-depth
+nested-array-max
+retrieve-depth
+nested-keyword-count
+reverse-array
+stack-queue
+balanced-parens
+linked-list-remove
+reverse-linked-list
+kth-to-last
+selection-sort
+merge-sort
+find-in-ordered-set
+matrix-transpose
+merge-ranges
+bst-sum
+bst-height
